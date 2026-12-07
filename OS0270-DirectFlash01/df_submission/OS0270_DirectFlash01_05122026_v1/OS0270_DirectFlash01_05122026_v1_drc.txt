@@ -1,0 +1,8 @@
+DRC report  : OS0270_DirectFlash01_05122026_v1.gds
+Deck        : cp8d_drc.drc  version 1.1 (16/09/2026)
+Tool        : KLayout 0.30.5
+Top cell    : OS0270
+Date        : 2026-12-05 11:25
+Violations  : 0
+Result      : CLEAN (0 violations)
+Result DB   : OS0270_DirectFlash01_05122026_v1_drc.lyrdb

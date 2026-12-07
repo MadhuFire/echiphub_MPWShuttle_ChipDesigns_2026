@@ -1,0 +1,23 @@
+net aliases (internal net -> pin): 3 {'SEL0': 'SLOT_LED[0]', 'SEL1': 'SLOT_LED[1]', 'U_TX.TX': 'UART_TX'} 
+pin CLK          left   (315.90,1221.00) -> PAD42 SPAD00  (PAD42_OUT)
+pin F1_CLK       bottom (4619.55,314.50) -> PAD11 ASPAD00  (PAD11)
+pin F1_CS_N      bottom (419.25,314.50) -> PAD1 ASPAD00  (PAD1)
+pin F1_DI        bottom (1121.25,314.50) -> PAD3 ASPAD00  (PAD3)
+pin F1_DO        bottom (871.65,314.50) -> PAD2 SPAD00  (PAD2_OUT)
+pin F2_CLK       right  (4685.90,4269.80) -> PAD21 ASPAD00  (PAD21)
+pin F2_CS_N      right  (4685.90,769.60) -> PAD13 ASPAD00  (PAD13)
+pin F2_DI        right  (4685.90,2519.70) -> PAD17 ASPAD00  (PAD17)
+pin F2_DO        right  (4685.90,1221.00) -> PAD14 SPAD00  (PAD14_OUT)
+pin LED_BUSY     top    (2868.45,4684.50) -> PAD27 ASPAD00  (PAD27)
+pin LED_KNOWN    top    (2170.35,4684.50) -> PAD29 ASPAD00  (PAD29)
+pin LED_RX       left   (315.90,3570.50) -> PAD37 ASPAD00  (PAD37)
+pin RST_N        left   (315.90,4021.90) -> PAD36 SPAD00  (PAD36_OUT)
+pin SLOT_LED[0]  bottom (2170.35,314.50) -> PAD5 ASPAD00  (PAD5)
+pin SLOT_LED[1]  bottom (2868.45,314.50) -> PAD7 ASPAD00  (PAD7)
+pin UART_RX      left   (315.90,521.70) -> PAD44 SPAD00  (PAD44_OUT)
+pin UART_TX      bottom (3921.45,314.50) -> PAD9 ASPAD00  (PAD9)
+VDD ring removed from the core: 2 metal1 + 4 metal2 shapes + 3680 via cells deleted;  81 left + 80 right fingers for 82 VDD rails (not drawn: 3 next to a pin, 0 with metal1 in the way)
+core rails (chip): VDD bottom rail centre y=363.25, GROUND bottom rail centre y=396.25 (30 um wide); strap tops nan / 404.2; 2 GROUND + 0 VDD straps
+labels copied: 46
+wrote OS0270.gds | top cells: ['OS0270']
+wrote OS0270.cdl | core pin -> net: {'CLK': 'PAD42_OUT', 'F1_CLK': 'PAD11', 'F1_CS_N': 'PAD1', 'F1_DI': 'PAD3', 'F1_DO': 'PAD2_OUT', 'F2_CLK': 'PAD21', 'F2_CS_N': 'PAD13', 'F2_DI': 'PAD17', 'F2_DO': 'PAD14_OUT', 'LED_BUSY': 'PAD27', 'LED_KNOWN': 'PAD29', 'LED_RX': 'PAD37', 'RST_N': 'PAD36_OUT', 'SLOT_LED[0]': 'PAD5', 'SLOT_LED[1]': 'PAD7', 'UART_RX': 'PAD44_OUT', 'UART_TX': 'PAD9'}

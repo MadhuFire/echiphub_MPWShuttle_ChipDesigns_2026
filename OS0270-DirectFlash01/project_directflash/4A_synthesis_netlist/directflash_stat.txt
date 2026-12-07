@@ -1,0 +1,41 @@
+
+19. Printing statistics.
+
+=== directflash_core ===
+
+   Number of wires:               3480
+   Number of wire bits:           4348
+   Number of public wires:         154
+   Number of public wire bits:     688
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3390
+     ADNR00                        191
+     AND200                        105
+     AND300                         38
+     AND400                         28
+     AND500                         12
+     AOI400                        127
+     DFFL11                        475
+     INVR00                        189
+     MX2100                        344
+     MX4100                         55
+     NND200                        496
+     NND300                        106
+     NND400                         43
+     NND500                         13
+     NOR200                        497
+     NOR300                         88
+     NOR400                         37
+     NOR600                          1
+     OAI400                         47
+     OR2100                        104
+     OR3100                         35
+     OR4100                          3
+     ORND00                        276
+     XNR200                         55
+     XOR200                         25
+
+   Chip area for module '\directflash_core': 8499.030000
+

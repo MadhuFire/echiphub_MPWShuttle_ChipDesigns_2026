@@ -1,0 +1,13 @@
+echiphub MPW Shuttle Chip Designs 2026
+Copyright 2026 <Your name> and <Friend's name>
+
+This repository is licensed under the Apache License, Version 2.0 (see the file LICENSE).
+It covers our own work: RTL, testbenches, flow and generator scripts, layouts (GDS) of our designs, reports and documentation.
+
+Not covered by this license (they belong to their owners and keep their own terms):
+  - the SCL / NIELIT pad frames (frame*.gds, frame*.cdl) and silicon-number ID blocks (*_SN.gds, id_block*.gds)
+  - SCL library, LEF and CDL files (for example core_iolib_cp8d.cdl, core_cp8d_adnr.lef, cp8d_core_typ_abc.lib)
+  - the SCL PDK, rule decks and cell models, which are not included here
+  - third-party tools (OpenLane, OpenROAD, Yosys, KLayout, Icarus Verilog, OpenSTA) used to make the designs
+
+No warranty: these chips were submitted for fabrication and have not been measured on silicon.

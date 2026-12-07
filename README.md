@@ -22,6 +22,8 @@ Four digital ASIC designs made by a team of two for the **NIELIT / SCL open-sour
 | OS0415 | `OS0415_MiniCalc01_04122026_v1.gds` | `e862ccab4c6cc2d3d9a4469f0f24669f` | 0 violations | LVS match; post-layout timing not verified |
 | OS0516 | `OS0516_Serial_Parallel_Converter_ASIC_05122026_v1.gds` | `512cc7f29dd4cfc1af0c587966fb7de2` | 0 violations | LVS match; gate-level simulation 4105 checks, 0 errors; STA with assumed constraints, positive slack |
 
+Check a file after downloading it: `md5sum <file>.gds` (Linux / Git Bash) or `certutil -hashfile <file>.gds MD5` (Windows) must print the number above.
+
 ## Repository layout
 
 ```
@@ -50,9 +52,9 @@ Apache License 2.0, see [`LICENSE`](LICENSE). [`NOTICE`](NOTICE) lists the files
 
 ## Team
 
-| Name | GitHub |
-|---|---|
-| `Madhu Kumaran A M` | `@MadhuFire` |
-| `Bhuvana J` | `@jbhuvana10` |
+| Name | GitHub | Role |
+|---|---|---|
+| `<Your name>` | `@<your-username>` | `<e.g. design, layout, verification>` |
+| `<Friend's name>` | `@<friend-username>` | `<e.g. RTL, simulation, documentation>` |
 
 Both team members work on this repository. The silicon-number blocks (OS0270, OS0331, OS0415, OS0516) were issued by NIELIT.

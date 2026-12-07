@@ -1,0 +1,22 @@
+[INFO]: Run Directory: /openlane/designs/project_scl_cp8d/project_directflash/runs/RUN
+[INFO]: Saving runtime environment...
+[INFO]: Preparing LEF files for the nom corner...
+[INFO]: Preparing LEF files for the min corner...
+[INFO]: Preparing LEF files for the max corner...
+[ERROR]: during executing openroad script /openlane/designs/project_scl_cp8d/project_directflash/3_src/placement_cp8d.tcl
+[ERROR]: Log: ../dev/null
+[ERROR]: Last 10 lines:
+[InitialPlace]  Iter: 16 CG residual: 0.00218452 HPWL: 322827237
+[InitialPlace]  Iter: 17 CG residual: 0.00154559 HPWL: 323161021
+[InitialPlace]  Iter: 18 CG residual: 0.00155833 HPWL: 323083087
+[InitialPlace]  Iter: 19 CG residual: 0.00175172 HPWL: 323113649
+[InitialPlace]  Iter: 20 CG residual: 0.00185139 HPWL: 322898998
+[ERROR GPL-0302] Use a higher -density or re-floorplan with a larger core area.
+Given target density: 0.25
+Suggested target density: 0.30
+Error: placement_cp8d.tcl, 24 GPL-0302
+child process exited abnormally
+
+[ERROR]: Creating issue reproducible...
+[INFO]: Saving runtime environment...
+[ERROR]: Failed to package reproducible.

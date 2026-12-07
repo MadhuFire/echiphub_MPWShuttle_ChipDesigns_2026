@@ -1,0 +1,82 @@
+Startpoint: _6293_ (rising edge-triggered flip-flop clocked by CLK')
+Endpoint: _6294_ (rising edge-triggered flip-flop clocked by CLK')
+Path Group: CLK
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+  41.50   41.50   clock CLK' (rise edge)
+   0.00   41.50   clock network delay (ideal)
+   0.00   41.50 ^ _6293_/C (DFFL11)
+   2.17   43.67 ^ _6293_/Q (DFFL11)
+   0.00   43.67 ^ _6294_/D (DFFL11)
+          43.67   data arrival time
+
+  41.50   41.50   clock CLK' (rise edge)
+   0.00   41.50   clock network delay (ideal)
+   0.00   41.50   clock reconvergence pessimism
+          41.50 ^ _6294_/C (DFFL11)
+   0.53   42.03   library hold time
+          42.03   data required time
+---------------------------------------------------------
+          42.03   data required time
+         -43.67   data arrival time
+---------------------------------------------------------
+           1.64   slack (MET)
+
+
+Startpoint: _6689_ (rising edge-triggered flip-flop clocked by CLK')
+Endpoint: _6595_ (rising edge-triggered flip-flop clocked by CLK')
+Path Group: CLK
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+  41.50   41.50   clock CLK' (rise edge)
+   0.00   41.50   clock network delay (ideal)
+   0.00   41.50 ^ _6689_/C (DFFL11)
+   5.91   47.41 v _6689_/Q (DFFL11)
+   2.47   49.88 ^ _3729_/OUT1 (NND200)
+   1.08   50.96 v _4846_/OUT1 (NOR300)
+   1.53   52.49 v _4853_/OUT1 (OR2100)
+   0.64   53.13 ^ _4866_/OUT1 (NND300)
+   0.47   53.60 v _4868_/OUT1 (NND300)
+   2.00   55.61 ^ _4871_/OUT1 (AOI400)
+  16.85   72.46 v _4872_/OUT1 (MX2100)
+   6.38   78.84 ^ _4885_/OUT1 (MX4100)
+   4.71   83.55 ^ _4891_/OUT1 (MX4100)
+   3.52   87.07 v _5379_/OUT1 (NOR600)
+   1.07   88.14 v _5433_/OUT1 (OR2100)
+   0.93   89.06 ^ _5437_/OUT1 (AOI400)
+   0.95   90.02 v _5438_/OUT1 (ORND00)
+   0.83   90.84 ^ _5440_/OUT1 (NOR300)
+   1.73   92.58 ^ _5441_/OUT1 (OR2100)
+   0.78   93.35 v _5615_/OUT1 (AOI400)
+   0.73   94.08 ^ _5617_/OUT1 (ORND00)
+   0.53   94.61 v _5619_/OUT1 (AOI400)
+   0.74   95.35 ^ _5621_/OUT1 (ORND00)
+   0.63   95.99 v _5624_/OUT1 (ADNR00)
+   1.06   97.05 ^ _5627_/OUT1 (OAI400)
+   1.00   98.05 v _5647_/OUT1 (MX2100)
+   0.67   98.71 ^ _5890_/OUT1 (ORND00)
+   2.80  101.51 v _5891_/OUT1 (XOR200)
+   2.76  104.27 ^ _5892_/OUT1 (XNR200)
+   1.45  105.72 v _5939_/OUT1 (XNR200)
+   0.56  106.28 ^ _5940_/OUT1 (NND200)
+   0.77  107.05 v _5943_/OUT1 (NND400)
+   0.00  107.05 v _6595_/D (DFFL11)
+         107.05   data arrival time
+
+ 124.50  124.50   clock CLK' (rise edge)
+   0.00  124.50   clock network delay (ideal)
+   0.00  124.50   clock reconvergence pessimism
+         124.50 ^ _6595_/C (DFFL11)
+  -0.43  124.07   library setup time
+         124.07   data required time
+---------------------------------------------------------
+         124.07   data required time
+        -107.05   data arrival time
+---------------------------------------------------------
+          17.02   slack (MET)
+
+

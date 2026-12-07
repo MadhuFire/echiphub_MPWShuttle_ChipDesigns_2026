@@ -1,0 +1,7 @@
+_0524_
+_2814_
+eco_rst_n1
+r2
+u_core.status[1]
+u_core.status[2]
+u_rx.data[5]

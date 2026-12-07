@@ -1,0 +1,9 @@
+2026-12-05 11:17:03 +0530: Starting running SCL C1D Klayout LVS runset on directflash_core.gds with top cell directflash_core
+2026-12-05 11:17:03 +0530: deep mode is enabled.
+2026-12-05 11:17:03 +0530: Netlist file: directflash_core.cdl
+2026-12-05 11:17:03 +0530: Extracted netlist file: directflash_core_extracted.cir
+2026-12-05 11:17:03 +0530: Final report: directflash_core.lvsdb
+2026-12-05 11:17:11 +0530: LVS Total Run time 8.058324 seconds
+2026-12-05 11:17:11 +0530: ==========================================
+2026-12-05 11:17:11 +0530: INFO : Congratulations! Netlists match.
+2026-12-05 11:17:11 +0530: ==========================================
